@@ -1,0 +1,14 @@
+.DS_Store
+*.log
+
+database/*.sql
+*.sql
+*.dump
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+
+.env
+
